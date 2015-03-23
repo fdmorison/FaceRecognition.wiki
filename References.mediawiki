@@ -4,6 +4,8 @@ Take a look at the link bellow for a good selection of papers by year:
 
 http://facedetection.com/publications/
 
+Now, some surveys:
+
 * [http://www.sciencepublication.org/ijast/documents/proceeding/47.pdf# Ramkumar, G., and M. Manikandan. "Face Recognition-Survey." Sciencepublication. org (2013): 260-268.]
 * [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.415.2082&rep=rep1&type=pdf# Pandya, Jigar M., Devang Rathod, and Jigna J. Jadav. "A survey of face recognition approach." International Journal of Engineering Research and Applications (IJERA) 3.1 (2013): 632-635.]
 
