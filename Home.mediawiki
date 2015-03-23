@@ -1,0 +1,5 @@
+= Datasets =
+
+* [http://facedetection.com/facedetection/datasets.htm]
+* [http://vision.ucsd.edu/content/yale-face-database]
+* [http://fei.edu.br/~cet/facedatabase.html]
