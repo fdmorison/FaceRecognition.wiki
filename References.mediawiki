@@ -2,7 +2,7 @@
 
 Take a look at the link bellow for a good selection of papers by year:
 
- [http://facedetection.com/publications/]
+http://facedetection.com/publications/
 
 == Gabriel ==
 
