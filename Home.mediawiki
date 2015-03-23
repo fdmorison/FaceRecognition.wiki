@@ -10,6 +10,7 @@ Other
 
 = References =
 
+== Gabriel ==
 * [http://arxiv.org/ftp/arxiv/papers/1502/1502.01241.pdf# A specialized face-processing network consistent with the representational geometry of monkey face patches]
 * [http://www.cs.ucsb.edu/~mturk/Papers/mturk-CVPR91.pdf# Face Recognition Using Eigenfaces]
 * [http://www.cs.ucsb.edu/~mturk/Papers/jcn.pdf# Eigenfaces for Recognition]
