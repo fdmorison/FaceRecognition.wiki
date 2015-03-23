@@ -1,0 +1,13 @@
+== Fabricio ==
+
+Take a look at the link bellow for a good selection of papers by year:
+
+ [http://facedetection.com/publications/]
+
+== Gabriel ==
+
+* [http://arxiv.org/ftp/arxiv/papers/1502/1502.01241.pdf# A specialized face-processing network consistent with the representational geometry of monkey face patches]
+* [http://www.cs.ucsb.edu/~mturk/Papers/mturk-CVPR91.pdf# Face Recognition Using Eigenfaces]
+* [http://www.cs.ucsb.edu/~mturk/Papers/jcn.pdf# Eigenfaces for Recognition]
+* R. L. Prates et al., "Filtros de correlação e características Invariantes à escala para o
+reconhecimento de faces," in Simpósio Brasileiro de Telecomunicações, 2012
