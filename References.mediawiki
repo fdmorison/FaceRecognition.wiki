@@ -4,6 +4,7 @@ Take a look at the link bellow for a good selection of papers by year:
 
 http://facedetection.com/publications/
 
+* [http://www.sciencepublication.org/ijast/documents/proceeding/47.pdf# Ramkumar, G., and M. Manikandan. "Face Recognition-Survey." Sciencepublication. org (2013): 260-268.]
 * [http://lda.tsu.tula.ru/papers/degtyarev-2010-icisp-ctfd.pdf# Degtyarev, Nikolay, and Oleg Seredin. "Comparative testing of face detection algorithms." Image and Signal Processing. Springer Berlin Heidelberg, 2010. 200-209.]
 
 * [http://research.microsoft.com/pubs/132077/facedetsurvey.pdf# Zhang, Cha, and Zhengyou Zhang. A survey of recent advances in face detection. Tech. rep., Microsoft Research, 2010.]
