@@ -13,6 +13,11 @@ Now, some surveys:
 
 * [http://research.microsoft.com/pubs/132077/facedetsurvey.pdf# Zhang, Cha, and Zhengyou Zhang. A survey of recent advances in face detection. Tech. rep., Microsoft Research, 2010.]
 
+Viola Jones
+
+* [http://www.hpl.hp.com/techreports/Compaq-DEC/CRL-2001-1.pdf# Viola, Paul, and Michael Jones. "Robust real-time object detection." International Journal of Computer Vision 4 (2001): 34-47.]
+* [http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf# Viola, Paul, and Michael J. Jones. "Robust real-time face detection." International journal of computer vision 57.2 (2004): 137-154.]
+
 == Gabriel ==
 
 * [http://arxiv.org/ftp/arxiv/papers/1502/1502.01241.pdf# Farzmahdi, Amirhossein, et al. "A specialized face-processing network consistent with the representational geometry of monkey face patches." arXiv preprint arXiv:1502.01241 (2015).]
