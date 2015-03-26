@@ -6,6 +6,7 @@
 
  http://blog.cordiner.net/2010/12/02/eigenfaces-face-recognition-matlab/
  http://www.pages.drexel.edu/~sis26/Eigenface%20Tutorial.htm
+ http://en.wikipedia.org/wiki/Eigenface
 
 * PCA in Matlab
 
