@@ -15,6 +15,7 @@ Now, some surveys:
 Viola Jones:
 * [http://www.hpl.hp.com/techreports/Compaq-DEC/CRL-2001-1.pdf# Viola, Paul, and Michael Jones. "Robust real-time object detection." International Journal of Computer Vision 4 (2001): 34-47.]
 * [http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf# Viola, Paul, and Michael J. Jones. "Robust real-time face detection." International journal of computer vision 57.2 (2004): 137-154.]
+* [http://cs.nyu.edu/~eugenew/publications/viola-facedet04-talk.pdf# Slides about above works]
 
 == Gabriel ==
 
