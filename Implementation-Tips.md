@@ -8,4 +8,4 @@
 
 * PCA in Matlab
 
-http://www.mathworks.com/help/stats/princomp.html
+ http://www.mathworks.com/help/stats/princomp.html
