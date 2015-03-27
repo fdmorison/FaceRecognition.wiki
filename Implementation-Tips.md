@@ -2,9 +2,13 @@
 
  http://www.mathworks.com/help/vision/ref/vision.cascadeobjectdetector-class.html?refresh=true
 
-* Track faces in a Video using Matlab
+* Track faces in a Webcam using Matlab
  
  http://www.mathworks.com/help/vision/examples/face-detection-and-tracking-using-live-video-acquisition.html
+
+* Track faces in an *.avi file using MatLab
+
+ http://www.mathworks.com/help/vision/examples/face-detection-and-tracking-using-the-klt-algorithm.html
 
 * SURF Method in Matlab
 
