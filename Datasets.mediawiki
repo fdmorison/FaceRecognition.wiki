@@ -1,6 +1,6 @@
 Take a look at the link bellow for a good selection of datasets:
 
-[http://facedetection.com/datasets/]
+[http://facedetection.com/datasets/] (video)
 
 Main
 * [http://www02.smt.ufrj.br/~tvdigital/muque/page_02.html#SEC2.1] 
@@ -8,3 +8,4 @@ Main
 Other
 * [http://vision.ucsd.edu/content/yale-face-database]
 * [http://fei.edu.br/~cet/facedatabase.html]
+* [http://www.cs.tau.ac.il/~wolf/ytfaces/] (video)
