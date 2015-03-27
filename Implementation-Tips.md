@@ -1,3 +1,7 @@
+* Cascade Object Detection in Matlab
+
+http://www.mathworks.com/help/vision/ref/vision.cascadeobjectdetector-class.html?refresh=true
+
 * SURF Method in Matlab
 
  http://www.mathworks.com/help/vision/ref/detectsurffeatures.html?refresh=true
